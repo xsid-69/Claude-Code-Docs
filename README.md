@@ -46,7 +46,7 @@
 
 ### ⚠️ Limitation
 - Text-only processing  
-- Cannot directly access systems  
+- Cannot directly access system
 
 ### 🛠️ Tool Use System
 ```
